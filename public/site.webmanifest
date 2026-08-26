@@ -1,0 +1,10 @@
+{
+  "name": "Cap Élan — Études en France",
+  "short_name": "Cap Élan",
+  "description": "Accompagnement indépendant des étudiants au Maroc pour préparer leur projet d’études en France.",
+  "lang": "fr-MA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#10243a"
+}
